@@ -1,0 +1,4 @@
+repositoryUrl,repositoryName,commitId,commitDate,commitMessage,authorName,authorEmail,authorState,authorNumber
+"https://gitlab.com/Fortify/example-eightball","Fortify/example-eightball","9f30b0486a18efc22997c075bdab8b2638e7d74c",2022-11-18T19:19:18,"Attempt to add Windows workflow","Ruud Senden","ruud.senden@microfocus.com",processed,1
+"https://gitlab.com/fortify-presales/InsecureRestAPI","fortify-presales/InsecureRestAPI","bf836dba0b2198c12d21ad5c1364c1d6d3f0c28b",2025-09-18T12:39:57,"Refactoring CI/CD templates",kadraman,klee2@opentext.com,processed,2
+"https://gitlab.com/fortify-presales/insecurewebapp","fortify-presales/insecurewebapp","3010cd1f540eb15fa6b867afe91402603969b000",2025-10-06T14:42:42,"Adding example screenshots",kadraman,klee2@opentext.com,processed,2

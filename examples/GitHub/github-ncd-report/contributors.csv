@@ -1,0 +1,15 @@
+authorName,authorEmail,authorState,authorNumber,contributionStatus,contributingAuthorNumber
+github-actions[bot],"41898282+github-actions[bot]@users.noreply.github.com",ignored,-1,ignored,-1
+"Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1,contributing,1
+rsenden,"rsenden@users.noreply.github.com",processed,2,duplicate,1
+MonsieurCo,"48797321+MonsieurCo@users.noreply.github.com",processed,3,contributing,2
+"Kevin A. Lee","4321872+kadraman@users.noreply.github.com",processed,4,contributing,3
+kadraman,klee2@opentext.com,processed,11,duplicate,3
+akevinlee,kevin.lee@microfocus.com,processed,12,duplicate,3
+kadraman,kevin.lee@microfocus.com,processed,13,duplicate,3
+Copilot,"198982749+Copilot@users.noreply.github.com",processed,5,contributing,4
+"Sangamesh V.","60685551+SangameshV@users.noreply.github.com",processed,6,contributing,5
+"Madhur  Jain","87946372+jmadhur87@users.noreply.github.com",processed,7,contributing,6
+kireetivar,"81861747+kireetivar@users.noreply.github.com",processed,8,contributing,7
+"Rohit Baryha","72431329+rohitbaryha1@users.noreply.github.com",processed,9,contributing,8
+github-actions,"github-actions@fortify.com",processed,10,contributing,9

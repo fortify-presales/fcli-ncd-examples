@@ -1,0 +1,4 @@
+repositoryUrl,repositoryName,authorName,authorEmail,authorState,authorNumber
+"https://gitlab.com/Fortify/example-eightball","Fortify/example-eightball","Ruud Senden","ruud.senden@microfocus.com",processed,1
+"https://gitlab.com/fortify-presales/InsecureRestAPI","fortify-presales/InsecureRestAPI",kadraman,klee2@opentext.com,processed,2
+"https://gitlab.com/fortify-presales/insecurewebapp","fortify-presales/insecurewebapp",kadraman,klee2@opentext.com,processed,2

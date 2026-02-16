@@ -1,0 +1,6 @@
+repositoryUrl,repositoryName,visibility,fork,status,reason
+"https://dev.azure.com/fortify-presales/IWA-DotNet/_git/IWA-DotNet","fortify-presales/IWA-DotNet/IWA-DotNet",unknown,false,included,"Matches all criteria"
+"https://dev.azure.com/fortify-presales/Azure%20Pipelines%20Tasks/_git/Azure%20Pipelines%20Tasks","fortify-presales/Azure Pipelines Tasks/Azure Pipelines Tasks",unknown,false,excluded,"Doesn't match expression"
+"https://dev.azure.com/fortify-presales/EightBallCpp/_git/EightBallCpp","fortify-presales/EightBallCpp/EightBallCpp",unknown,false,empty,"No commits found"
+"https://dev.azure.com/fortify-presales/EightBall.NET/_git/EightBall.NET","fortify-presales/EightBall.NET/EightBall.NET",unknown,false,included,"Matches all criteria"
+"https://dev.azure.com/fortify-presales/OctaneDemoApp/_git/OctaneDemoApp","fortify-presales/OctaneDemoApp/OctaneDemoApp",unknown,false,empty,"No commits found"

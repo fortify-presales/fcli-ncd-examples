@@ -1,0 +1,21 @@
+---
+reportType: Number of Contributing Developers (NCD) Report
+reportDate: Mon Feb 16 14:23:11 GMT 2026
+generatedBy: "fcli version 3.14.3, built on 2026-01-21 11:22:00"
+repositoryCounts:
+  total: 119
+  included: 25
+  excluded: 94
+  empty: 0
+  error: 0
+commitCount:
+  analyzed: 2935
+authorCount:
+  total: 14
+  contributing: 9
+  ignored: 1
+  nonIgnored: 13
+  duplicate: 4
+logCounts:
+  error: 0
+  warn: 0

@@ -1,0 +1,95 @@
+# This configuration file specifies configuration settings for the 
+# 'fcli util ncd-report generate' command. For documentation purposes,
+# a copy of the configuration file used to generate an NCD report is
+# included in the report output.
+#
+# When customizing this configuration file, it is recommended to stick  
+# to the original Yaml structure. In particular, note the '>' in 
+# 'someExpression: >', with the expression itself on subsequent lines. 
+# The '>' serves two puposes; it allows for expressions to be spread 
+# across multiple lines, and it avoids any special characters like hashes 
+# and quotes in the expression to be interpreted by the Yaml processor.
+
+# Define contributor processing settings. 
+# Expressions in this section can reference the following author properties:
+# - name: Author name
+# - email: Author email address
+# - lcName: Lowercase author name for case-insensitive comparisons
+# - lcEmail: Lowercase author email address
+# - lcEmailDomain: Lowercase author email domain name
+# - lcEmailName: Lowercase author email name (everything before '@') 
+# - cleanName: Lowercase author name with all non-letters removed
+# - cleanEmailName: Lowercase author email name with all special characters 
+#                   and leading digits removed
+contributor:
+  # Ignore all contributors matching the given Spring Expression Language
+  # expression, based on the author properties listed above. Commonly used 
+  # to ignore bot users, like in this example. 
+  ignoreExpression: >
+    lcName matches '.*\[bot\]'
+    
+  # This expression allows for authors 'a1' and 'a2' to be marked as 
+  # duplicates if the expression returns true. The sample expression 
+  # listed here usually gives pretty good results.
+  duplicateExpression: >
+    a1.cleanName==a2.cleanName ||
+    a1.cleanEmailName==a2.cleanEmailName ||
+    a1.cleanName==a2.cleanEmailName
+
+# Sources for the NCD report 
+sources: 
+  # Optional global setting to specify whether forked repositories should be 
+  # included in the report. By default, forks will not be included. 
+  # includeForks: true                             
+ 
+  ado:                              
+    # Optional Azure DevOps API URL. If not defined, 'https://dev.azure.com' will be used.
+    # Note that organization(s) are defined below and should not be included in the baseUrl.
+  - baseUrl: https://dev.azure.com
+    # Optional Azure Devops token expression to authenticate with the given Azure DevOps API URL. 
+    # If not specified, only public repositories will be loaded, and low Azure DevOps rate 
+    # limits may affect report generation. See GitHub comments above for different ways to 
+    # retrieve the token value.
+    tokenExpression: >                          
+      #env("AZURE_DEVOPS_TOKEN")
+
+    # Optionally override the global includeForks setting for this 
+    # Azure DevOps instance.
+    # includeForks: true 
+
+    # repositoryIncludeExpression: > 
+    #  name matches "fcli|FortifyVulnerabilityExporter"
+  
+    # Configure one or more Azure DevOps organizations to be processed
+    organizations:                      
+      # Required organization name
+    - name: fortify-presales
+
+      # Optional project name(s). By default, all projects will be processed.
+      #projects:
+      #- name: foo
+      #- name: bar
+      
+      # Optionally override the includeForks setting for this organization 
+      # includeForks: false
+      
+      # Optionally override the repositoryIncludeExpression defined above
+      # for this organization.
+      repositoryIncludeExpression: > 
+        project.description matches "(?i).*fortify.*"
+    
+    # Second organization on same Azure DevOps instance to be included in the report.    
+    # We override the default repositoryIncludeExpression to include all
+    # repositories in this organization.
+    #- name: fod-dev 
+    #  repositoryIncludeExpression: >
+    #    true
+  
+  # Optionally configure additional Azure DevOps instances       
+  #- baseUrl: https://dev.example.com
+  #  tokenExpression: >-                          
+  #    #env("MYCOMPANY_AZURE_DEVOPS_TOKEN")
+  #  organizations:
+  #  - name: org1
+                                    
+    

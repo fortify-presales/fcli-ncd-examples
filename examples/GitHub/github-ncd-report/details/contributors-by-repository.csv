@@ -1,0 +1,49 @@
+repositoryUrl,repositoryName,authorName,authorEmail,authorState,authorNumber
+"https://github.com/fortify/fortify-ssc-parser-sarif","fortify/fortify-ssc-parser-sarif","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-sarif","fortify/fortify-ssc-parser-sarif",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-sarif","fortify/fortify-ssc-parser-sarif",github-actions[bot],"41898282+github-actions[bot]@users.noreply.github.com",ignored,-1
+"https://github.com/fortify/fortify-ssc-parser-sarif","fortify/fortify-ssc-parser-sarif",MonsieurCo,"48797321+MonsieurCo@users.noreply.github.com",processed,3
+"https://github.com/fortify/fortify-ssc-parser-owasp-dependency-check","fortify/fortify-ssc-parser-owasp-dependency-check","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-owasp-dependency-check","fortify/fortify-ssc-parser-owasp-dependency-check",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-tenable-io-cs","fortify/fortify-ssc-parser-tenable-io-cs","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-tenable-io-cs","fortify/fortify-ssc-parser-tenable-io-cs",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/FortifySyncFoDToSSC","fortify/FortifySyncFoDToSSC","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/FortifySyncFoDToSSC","fortify/FortifySyncFoDToSSC",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-clair-yair","fortify/fortify-ssc-parser-clair-yair","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-clair-yair","fortify/fortify-ssc-parser-clair-yair",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-clair-rest","fortify/fortify-ssc-parser-clair-rest","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-clair-rest","fortify/fortify-ssc-parser-clair-rest",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-symfony-security-checker","fortify/fortify-ssc-parser-symfony-security-checker","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-burp","fortify/fortify-ssc-parser-burp","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-burp","fortify/fortify-ssc-parser-burp",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/FortifyVulnerabilityExporter","fortify/FortifyVulnerabilityExporter","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-sample","fortify/fortify-ssc-parser-sample","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-sample","fortify/fortify-ssc-parser-sample",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-php-security-checker","fortify/fortify-ssc-parser-php-security-checker","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/FortifyToolsInstaller","fortify/FortifyToolsInstaller","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fcli",fortify/fcli,"Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fcli",fortify/fcli,"Kevin A. Lee","4321872+kadraman@users.noreply.github.com",processed,4
+"https://github.com/fortify/fcli",fortify/fcli,Copilot,"198982749+Copilot@users.noreply.github.com",processed,5
+"https://github.com/fortify/fcli",fortify/fcli,github-actions[bot],"41898282+github-actions[bot]@users.noreply.github.com",ignored,-1
+"https://github.com/fortify/fcli",fortify/fcli,rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fcli",fortify/fcli,"Sangamesh V.","60685551+SangameshV@users.noreply.github.com",processed,6
+"https://github.com/fortify/fcli",fortify/fcli,"Madhur  Jain","87946372+jmadhur87@users.noreply.github.com",processed,7
+"https://github.com/fortify/fcli",fortify/fcli,kireetivar,"81861747+kireetivar@users.noreply.github.com",processed,8
+"https://github.com/fortify/CloudDevSecOpsTemplates","fortify/CloudDevSecOpsTemplates","Rohit Baryha","72431329+rohitbaryha1@users.noreply.github.com",processed,9
+"https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx","fortify/fortify-ssc-parser-generic-cyclonedx","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx","fortify/fortify-ssc-parser-generic-cyclonedx",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/fortify-ssc-parser-debricked-cyclonedx","fortify/fortify-ssc-parser-debricked-cyclonedx","Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/fortify-ssc-parser-debricked-cyclonedx","fortify/fortify-ssc-parser-debricked-cyclonedx",rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/github-action",fortify/github-action,"Ruud Senden","8635138+rsenden@users.noreply.github.com",processed,1
+"https://github.com/fortify/github-action",fortify/github-action,rsenden,"rsenden@users.noreply.github.com",processed,2
+"https://github.com/fortify/github-action",fortify/github-action,github-actions,"github-actions@fortify.com",processed,10
+"https://github.com/fortify/github-action",fortify/github-action,github-actions[bot],"41898282+github-actions[bot]@users.noreply.github.com",ignored,-1
+"https://github.com/fortify-presales/IWA-Java","fortify-presales/IWA-Java",kadraman,klee2@opentext.com,processed,11
+"https://github.com/fortify-presales/IWAAngularUI","fortify-presales/IWAAngularUI",akevinlee,kevin.lee@microfocus.com,processed,12
+"https://github.com/fortify-presales/IWA-Mobile","fortify-presales/IWA-Mobile",kadraman,kevin.lee@microfocus.com,processed,13
+"https://github.com/fortify-presales/IWA-API-Java","fortify-presales/IWA-API-Java",kadraman,kevin.lee@microfocus.com,processed,13
+"https://github.com/fortify-presales/IWA-UI-Angular","fortify-presales/IWA-UI-Angular",kadraman,klee2@opentext.com,processed,11
+"https://github.com/fortify-presales/IWA-API-Go","fortify-presales/IWA-API-Go",kadraman,klee2@opentext.com,processed,11
+"https://github.com/fortify-presales/IWA-Microservices-old","fortify-presales/IWA-Microservices-old",kadraman,klee2@opentext.com,processed,11
+"https://github.com/fortify-presales/IWA-Microservices","fortify-presales/IWA-Microservices",kadraman,klee2@opentext.com,processed,11
+"https://github.com/fortify-presales/IWA-Microservices","fortify-presales/IWA-Microservices","Kevin A. Lee","4321872+kadraman@users.noreply.github.com",processed,4
